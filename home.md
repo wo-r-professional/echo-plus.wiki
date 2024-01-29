@@ -1,0 +1,2 @@
+# Proview Extension Wiki
+This is the documentation for Proview, it goes over everything you see in the extension, as to make sure you do not get confused by any of the features this amazing extension contains.
