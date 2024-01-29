@@ -1,6 +1,16 @@
-Documentation Sidebar
+### Proview Documentation
+[Main Page](https://github.com/wo-r/proview-for-echo/wiki)
 
-* How to install Proview
-* How to change settings in Proview
+### Setup
+[How to install Proview]() <br>
+[How to change settings in Proview]()
 
-<!-- TODO: add links to pages -->
+### Features
+[Automatically update extension]() <br>
+[Automatically login]() <br>
+[Replace standards with percents]() <br>
+[Hide courses]() <br>
+[Quality of life features]() <br>
+[Enable custom stylesheets]() <br>
+[Remove thumbnails]() <br>
+[Custom background]()
