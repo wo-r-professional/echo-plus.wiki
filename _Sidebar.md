@@ -1,11 +1,11 @@
-### Proview Documentation
+## Proview Documentation
 [Main Page](https://github.com/wo-r/proview-for-echo/wiki)
 
-### Setup
+## Setup
 [How to install Proview]() <br>
 [How to change settings in Proview]()
 
-### Features
+## Features
 [Automatically update extension]() <br>
 [Automatically login]() <br>
 [Replace standards with percents]() <br>
