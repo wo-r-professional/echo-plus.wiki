@@ -8,7 +8,7 @@
 ## Features
 [Automatically update extension](https://github.com/wo-r/proview-for-echo/wiki/Automatically-update-extension) <br>
 [Automatically login](https://github.com/wo-r/proview-for-echo/wiki/Automatically-login) <br>
-[Replace standards with percents]() <br>
+[Replace standards with percents](https://github.com/wo-r/proview-for-echo/wiki/Replace-standards-with-percents) <br>
 [Hide courses]() <br>
 [Quality of life features]() <br>
 [Enable custom stylesheets]() <br>
