@@ -6,7 +6,7 @@
 [How to change settings in Proview]()
 
 ## Features
-[Automatically update extension]() <br>
+[Automatically update extension](https://github.com/wo-r/proview-for-echo/wiki/Automatically-update-extension) <br>
 [Automatically login]() <br>
 [Replace standards with percents]() <br>
 [Hide courses]() <br>
