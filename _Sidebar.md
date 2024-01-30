@@ -2,7 +2,7 @@
 [Main Page](https://github.com/wo-r/proview-for-echo/wiki)
 
 ## Setup
-[How to install Proview]() <br>
+[How to install Proview](https://github.com/wo-r/proview-for-echo/wiki/How-to-install-Proview) <br>
 [How to change settings in Proview](https://github.com/wo-r/proview-for-echo/wiki/How-to-change-settings-in-Proview)
 
 ## Features
