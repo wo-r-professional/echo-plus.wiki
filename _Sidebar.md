@@ -11,6 +11,4 @@
 [Replace standards with percents](https://github.com/wo-r/proview-for-echo/wiki/Replace-standards-with-percents) <br>
 [Hide courses](https://github.com/wo-r/proview-for-echo/wiki/Hide-courses) <br>
 [Quality of life features]() <br>
-[Enable custom stylesheets]() <br>
-[Remove thumbnails]() <br>
-[Custom background]()
+[Enable custom stylesheets]()
