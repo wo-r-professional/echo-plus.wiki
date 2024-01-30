@@ -1,0 +1,14 @@
+This feature contains several smaller features that I deemed not important enough for a setting. While these features still contribute to the overall use of the extension, they do not affect or cause any noticeable changes.
+
+## How they work
+The first feature currently is `Change base target`, which changes the `<base>` element to have `target="_blank"`. This allows for links to always open in new tabs.
+```html
+<base id="proview-base-change" href="/" target="_blank">
+```
+<br>
+
+The second feature currently is `Redirect on 404`. It checks if you are on the 404 page of Echo and instantly redirects you back to Echo.
+```js
+if (window.location.href.includes("404"))
+    window.location.href = "/";
+```
