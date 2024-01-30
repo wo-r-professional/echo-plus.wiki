@@ -3,7 +3,7 @@
 
 ## Setup
 [How to install Proview]() <br>
-[How to change settings in Proview]()
+[How to change settings in Proview](https://github.com/wo-r/proview-for-echo/wiki/How-to-change-settings-in-Proview)
 
 ## Features
 [Automatically update extension](https://github.com/wo-r/proview-for-echo/wiki/Automatically-update-extension) <br>
