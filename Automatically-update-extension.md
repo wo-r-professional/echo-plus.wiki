@@ -1,4 +1,3 @@
-## What is this feature?
 This feature determines when the extension needs to be updated. It prevents the user from needing to constantly check the extension repository for changes, since publishing this extension to most places that support that are costly.
 
 ## How it works
