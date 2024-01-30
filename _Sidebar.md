@@ -10,5 +10,5 @@
 [Automatically login](https://github.com/wo-r/proview-for-echo/wiki/Automatically-login) <br>
 [Replace standards with percents](https://github.com/wo-r/proview-for-echo/wiki/Replace-standards-with-percents) <br>
 [Hide courses](https://github.com/wo-r/proview-for-echo/wiki/Hide-courses) <br>
-[Quality of life features]() <br>
+[Quality of life features](https://github.com/wo-r/proview-for-echo/wiki/Quality-of-life-features) <br>
 [Enable custom stylesheets]()
