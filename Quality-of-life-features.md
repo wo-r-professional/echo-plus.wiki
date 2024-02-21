@@ -12,3 +12,9 @@ The second feature currently is `Redirect on 404`. It checks if you are on the 4
 if (window.location.href.includes("404"))
     window.location.href = "/";
 ```
+<br>
+
+The third feature currently is `Un-disable disabled`. It looks for any element with `disabled=""`, and removes it.
+```js
+$("button[disabled], input[disabled], div:has(input[disabled]).mdc-text-field--disabled").removeAttr("disabled").removeClass("mdc-text-field--disabled");
+```
