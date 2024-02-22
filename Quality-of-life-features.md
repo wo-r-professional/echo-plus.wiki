@@ -18,6 +18,7 @@ The third feature currently is `Un-disable disabled`. It looks for any element w
 ```js
 $("button[disabled], input[disabled], div:has(input[disabled]).mdc-text-field--disabled").removeAttr("disabled").removeClass("mdc-text-field--disabled");
 ```
+<br>
 
 The fourth feature currently is `Stayed logged in`. This is a predecessor from `Automatically login`. Instead of looking for inputs and such, it simply only looks for the username & password, then logs into `login3` replacing the `expireseconds` to `-1` causing it to be in a state of infinity.
 ```js
