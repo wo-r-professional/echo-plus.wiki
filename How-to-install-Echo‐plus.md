@@ -1,4 +1,4 @@
-Installing is quite easy, this page will show you how to install Proview for **Chrome**, **Opera**, and **Firefox**.
+Installing is quite easy, this page will show you how to install Echo+ for **Chrome**, **Opera**, and **Firefox**.
 
 ## Firefox
 Simply visit [here](https://addons.mozilla.org/en-US/firefox/addon/proview-for-echo/) to install the latest version of Proview for firefox.
