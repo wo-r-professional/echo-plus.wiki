@@ -2,8 +2,8 @@
 [Main Page](https://github.com/wo-r-professional/echo-plus/wiki)
 
 ## Setup
-[How to install Echo+](https://github.com/wo-r-professional/echo-plus/wiki/How-to-install-Echo+) <br>
-[How to change settings in Echo+](https://github.com/wo-r-professional/echo-plus/wiki/How-to-change-settings-in-Echo+)
+[How to install Echo+](https://github.com/wo-r-professional/echo-plus/wiki/How-to-install-Echo-plus) <br>
+[How to change settings in Echo+](https://github.com/wo-r-professional/echo-plus/wiki/How-to-change-settings-in-Echo-plus)
 
 ## Features
 [Change profile picture](https://github.com/wo-r-professional/echo-plus/wiki/Change-profile-picture) <br>
