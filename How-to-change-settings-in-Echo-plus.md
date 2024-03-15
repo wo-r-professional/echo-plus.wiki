@@ -8,4 +8,4 @@ These are the settings listed in order and set to their default state. This is w
 
 <img width="375" src="https://github.com/wo-r-professional/echo-plus/assets/78428114/c89f0b10-f3e1-471b-a355-4c615ee42082">
 
-To change the settings and save them, simply click a checkbox or type in an input and click the `Save` button below it all (do not confuse this with the save button at the top, which is for Echo's settings).
+To change the settings and save them, simply click a checkbox or type in an input and click the `Save` button at the top of the page.
